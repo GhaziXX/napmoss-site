@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  {% include head.html %}
+  <title>Motesong · {{ site.title }}</title>
+</head>
+<body data-field="play">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="chain" aria-hidden="true"><b>0</b><small>CHAIN</small></div>
+  <button class="pill sound" type="button" aria-pressed="false">♪ Sound off</button>
+  <div class="page">
+    <section class="hero">
+      <span class="studio">napmoss games presents</span>
+      <h1>MOTESONG</h1>
+      <p class="tag">One tap. A sky of motes. Every chain is a song.</p>
+      <div class="actions">
+        <span class="sticker">Coming soon · Android &amp; iOS</span>
+      </div>
+      <p class="hint">Tap the sky to light a Spark ✦</p>
+    </section>
+{{ content }}
+    {% include foot.html %}
+  </div>
+  <script src="/assets/motes.js" defer></script>
+</body>
+</html>
