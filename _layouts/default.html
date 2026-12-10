@@ -2,17 +2,15 @@
 <html lang="{{ site.lang | default: 'en' }}">
 <head>
   {% include head.html %}
-  <title>{{ content | split: '</h1>' | first | split: '>' | last | strip_html | strip }} · {{ site.title }}</title>
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 </head>
-<body data-field="drift">
-  <canvas id="sky" aria-hidden="true"></canvas>
+<body>
   <div class="page">
-    {% include top.html %}
-    <main class="card">
+    {% unless page.url == "/" %}<a class="wordmark" href="/">MOTESONG<small>by napmoss games</small></a>{% endunless %}
+    <main>
 {{ content }}
     </main>
     {% include foot.html %}
   </div>
-  <script src="/assets/motes.js" defer></script>
 </body>
 </html>
