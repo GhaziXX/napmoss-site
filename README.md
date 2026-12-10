@@ -1,1 +1,1 @@
-Source of napmoss.de (GitHub Pages, Jekyll). Pages: index, support, privacy, terms, imprint. Edit the `.md` files; GitHub Pages rebuilds on push.
+Source of napmoss.de (GitHub Pages, Jekyll): the Motesong page, privacy and imprint. Edit the files; GitHub Pages rebuilds on push.

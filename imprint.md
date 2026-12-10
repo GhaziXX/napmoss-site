@@ -1,3 +1,7 @@
+---
+title: Imprint
+---
+
 # Imprint
 
 Motesong is published by:
