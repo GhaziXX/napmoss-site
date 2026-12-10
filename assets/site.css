@@ -27,8 +27,8 @@ body {
 .page { max-width: 40rem; min-height: 100vh; margin: 0 auto; padding: 2rem 1.25rem; display: flex; flex-direction: column; }
 main { flex: 1; overflow-wrap: anywhere; }
 
-.wordmark { display: inline-block; margin-bottom: 1.5rem; font: 800 1.3rem/1 "Bricolage", sans-serif; letter-spacing: 0.04em; color: var(--c-accent); text-decoration: none; }
-.wordmark small { display: block; font: 600 0.7rem/1 "Fredoka", sans-serif; letter-spacing: 0.2em; color: var(--c-muted); margin-top: 0.3rem; }
+.studio { align-self: flex-start; font: 600 0.8rem/1 "Fredoka", sans-serif; letter-spacing: 0.32em; text-transform: uppercase; color: var(--c-muted); text-decoration: none; margin-bottom: 1.5rem; }
+.studio:hover { color: var(--c-accent); }
 
 h1, h2 { font-family: "Bricolage", sans-serif; font-weight: 800; line-height: 1.15; }
 h1 { font-size: clamp(2rem, 6vw, 2.6rem); margin: 0 0 0.5rem; color: var(--c-accent); }
@@ -42,9 +42,9 @@ li::marker { color: var(--c-accent); }
 
 /* Home: the icon, the name, one line and the way to reach us. */
 .hero { min-height: 80vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.hero .icon { width: 160px; height: 160px; border-radius: 36px; margin-bottom: 1.5rem; box-shadow: 0 0 60px rgba(127, 217, 203, 0.25); }
-.hero .studio { font: 600 0.8rem/1 "Fredoka", sans-serif; letter-spacing: 0.32em; text-transform: uppercase; color: var(--c-muted); }
-.hero h1 { font-size: clamp(2.6rem, 12vw, 6rem); margin: 0.5rem 0 0.3rem; letter-spacing: 0.05em; text-shadow: 0 0 32px rgba(127, 217, 203, 0.45); }
+.hero .title { display: flex; align-items: center; justify-content: center; gap: clamp(0.75rem, 3vw, 1.5rem); margin-bottom: 1rem; }
+.hero .icon { width: clamp(56px, 14vw, 96px); height: auto; border-radius: 22%; box-shadow: 0 0 40px rgba(127, 217, 203, 0.25); }
+.hero h1 { font-size: clamp(2.2rem, 9vw, 5rem); margin: 0; letter-spacing: 0.05em; white-space: nowrap; overflow-wrap: normal; text-shadow: 0 0 32px rgba(127, 217, 203, 0.45); }
 .hero .tag { font-size: clamp(1.1rem, 3.5vw, 1.4rem); margin: 0 0 1.6rem; }
 .hero .contact { color: var(--c-muted); margin-top: 2rem; }
 .sticker { font: 600 0.85rem/1 "Fredoka", sans-serif; color: var(--c-sticker-ink); background: var(--c-sticker); padding: 0.45rem 0.8rem; border-radius: 999px; transform: rotate(-3deg); }
