@@ -55,7 +55,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 - **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
 - **Emails:** until your question is settled, or longer if the law says so.
 
-To have data deleted, use the Support button in the game's Settings: its email includes the random IDs we need to find your data. Please leave them in. Without them we may not find it, since we don't know who you are.
+**To have your data deleted,** open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your play statistics and player ID, and pass requests about ad data on to Unity. Crash reports delete themselves after 90 days at most.
 
 ## Your rights
 
