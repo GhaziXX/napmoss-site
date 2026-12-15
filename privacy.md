@@ -4,62 +4,73 @@ title: Privacy policy
 
 # Privacy policy
 
-Last updated: 10 December 2026
+Last updated: 15 December 2026
 
-This policy covers the games and the website of napmoss games, run by Ghazi Tounsi in Germany ("we", "us").
+This privacy policy covers **Motesong**, any other napmoss games and the website napmoss.de. Ghazi Tounsi in Germany runs napmoss games and is responsible for your data ("we", "us"). Write to [hello@napmoss.de](mailto:hello@napmoss.de); our postal address is in the [imprint](/imprint).
 
-**In short:** we have no accounts and no servers of our own, and we never ask for your name or email. Your progress stays on your device. Our games use a few partner services for ads, analytics, crash reports, purchases and online features. Those partners receive device and usage data under their own privacy policies. You decide about personalized ads, and you can change your mind in the game.
+**In short:** you need no account with us, and the game never asks for your name or email. Partner services get data from your device to run ads, statistics, crash reports and purchases. You choose about personalized ads and play statistics, and can change your mind at any time.
 
-## What data is used
+## What we use, and why
 
-We collect nothing ourselves. The partner services in our games may receive:
+- **Your progress** is saved on your device. Android may include it in your phone's normal backup.
+- **Ads** (Unity LevelPlay, Unity Ads, ironSource Ads) pay for the free game. These services get your IP address and the rough location it gives, your advertising ID and other device IDs, device details such as model, system and language, and which ads you saw or tapped. With **Personalized ads** they use this to pick ads for you. With **General ads** we tell them not to, but they still use some of it to show and count ads and stop fraud.
+- **Play statistics** (Unity Analytics) show us which levels are too hard or broken: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
+- **Crash reports** (Unity Diagnostics) help us fix the game: what went wrong, device details and a random ID. They are always on.
+- **Remote settings** (Unity Remote Config) let us tune the game without an update, for example how often ads show. At each start the game signs in to Unity with a random player ID and sends device details. They are always on.
+- **Purchases** go through Google Play or the App Store. We never see your payment details. The game and Unity's purchase service get the product and the receipt, and Unity also gets random IDs and device details.
+- **Google Play Games, or Game Center and iCloud,** handle achievements, leaderboards and cloud save if you are signed in. Leaderboards can show other players your platform name, picture and score. Cloud saves are kept in your own Google or Apple account.
+- **Emails:** we get your address and your message. The Support button adds the game version, your phone model and system, and your last round. You can delete these lines before you send.
 
-- device identifiers: the advertising ID (Android) or IDFA (iOS, only if you allow tracking), the IDFV and a random installation ID
-- your IP address and the approximate location (country or region) it gives
-- device details such as model, operating system and language
-- gameplay and ad events: sessions, levels played, ads seen or tapped, purchases
-- crash reports
+We never collect your precise location, contacts or photos. Data is encrypted on its way to these services.
 
-We never collect your precise location, contacts, photos or payment details.
+## Our legal reasons
 
-## Partners
+- **Your consent:** personalized ads and play statistics, where the game asks you first.
+- **Our contract with you:** purchases, achievements, leaderboards and cloud save.
+- **Our legitimate interests:** paying for a free game with ads, stopping ad fraud, fixing crashes, tuning the game and answering emails. Where the game doesn't ask first, this also covers personalized ads and play statistics.
 
-- **Ads:** Unity LevelPlay, Unity Ads and Google AdMob
-- **Analytics, remote settings and crash reports:** Unity Gaming Services
-- **Purchases:** Google Play and the Apple App Store handle payment; we only get a receipt
-- **Sign-in, achievements, leaderboards and cloud save:** Google Play Games, and Apple Game Center with iCloud. Leaderboards show your platform name and score to other players.
+You don't have to give us any data, but ads, purchases or cloud save can't work without it.
 
-Their policies: [Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy), [Google](https://policies.google.com/privacy), [Google ads](https://policies.google.com/technologies/partner-sites), [Apple](https://www.apple.com/legal/privacy/). Most of these partners are in the United States and protect transfers with the safeguards their policies describe.
+## Who gets the data
 
-## Why
+- **Unity** and its company ironSource: [player privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy). Unity runs statistics, crash reports and remote settings for us. For ads it also decides for itself how it uses the data, and may share it with advertisers and the companies that measure their ads.
+- **[Google](https://policies.google.com/privacy)** on Android, **[Apple](https://www.apple.com/legal/privacy/en-ww/)** on iOS
+- **Our email provider**, if you write to us
 
-To show ads and give you the rewards you watch them for, to see which levels are too hard or broken, to fix crashes, to handle purchases, and to keep your progress in your own cloud account. We rely on your consent for personalized ads and, where the law asks for it, analytics; on our legitimate interest for basic ads, fraud prevention and crash reports; and on our contract with you for purchases and cloud save.
+Some data goes outside the EU, mainly to the United States and, for ironSource, Israel. Unity and Apple protect it with the EU's standard contractual clauses and Google with the EU-US Data Privacy Framework; the EU recognizes Israel's data protection as adequate. Ask us if you want to see these safeguards.
 
 ## Your choices
 
-- **Privacy options** in the game's Settings change your ad and analytics consent at any time, including the US opt-out of sharing for targeted ads.
-- **iOS:** change tracking in iOS Settings → Privacy & Security → Tracking.
-- **Android:** reset or delete your advertising ID in your phone's settings.
-- **Cloud save** can be switched off in the game's Settings.
-
-## Children
-
-Our games are for a general audience aged 13 and over and are not directed at children. If you believe data about a child under 13 reached our partners, write to us and we will ask them to delete it.
+- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads and play statistics at any time.
+- **When we ask:** if your phone's region is in the EU or EEA, the UK or Switzerland, no ads load and no statistics are sent until you answer. If you say yes, the statistics include the levels you just played. In other regions both are on until you choose General ads.
+- **In your phone's settings:** delete your advertising ID (Android), or change tracking under Privacy & Security → Tracking (iOS).
+- **In a Unity ad:** the Data Privacy icon lets you opt out, or see or delete the data Unity holds for ads.
+- **Cloud save** can be switched off in the game's Settings. The copy already in your account stays there.
 
 ## Keeping and deleting data
 
-Deleting a game removes its data from your device. Partners keep data as long as their policies say. Write to us to see, correct or delete your data and we will pass the request on; since we don't know who you are, we may ask for your in-game ID.
+- **On your device:** until you delete the game. A phone backup may bring it back.
+- **Play statistics:** 13 months. **Crash reports:** up to 90 days.
+- **Ads, remote settings and purchases at Unity:** as long as Unity needs the data, as its policy explains.
+- **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
+- **Emails:** until your question is settled, or longer if the law says so.
+
+To have data deleted, write to us. We don't know who you are and the game doesn't show its random IDs, so we may not find your data. If you bought something, an order number helps.
 
 ## Your rights
 
-In the EU and UK you can ask to see, correct, delete or move your data, object to its use, withdraw consent, and complain to a data protection authority. In California and other US states you can ask what is collected, ask for it to be deleted, and opt out of its sharing for targeted ads. We do not sell data for money.
+You can ask us to show, correct, delete or hand over your data, or to limit its use. You can **object** to anything based on our legitimate interests. You can withdraw consent at any time; that doesn't change what was lawful before. You can also complain to a data protection authority: [the one where you live](https://www.edpb.europa.eu/about-edpb/our-members_en), [ours in Baden-Württemberg](https://www.baden-wuerttemberg.datenschutz.de/beschwerde/) or the [ICO](https://ico.org.uk/make-a-complaint/) in the UK.
+
+**California and other US states:** you can ask what is collected and have it corrected or deleted, and we won't treat you differently for it. We don't sell data for money, but giving it to ad partners for personalized ads can count as "selling" or "sharing". To opt out, choose General ads in Privacy options. We pass that choice on to our ad partners.
+
+## Children
+
+Our games are for people aged 13 and over and are not directed at children. If you are under 16, choose General ads or ask a parent first. If you think we have data about a child under 13, write to us and we will do what we can to have it deleted.
 
 ## This website
 
-napmoss.de is hosted by GitHub Pages, which logs visitors' IP addresses for security ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). The site sets no cookies and loads no trackers or outside fonts.
+napmoss.de is hosted by GitHub Pages in the United States, which logs visitors' IP addresses for security, our legitimate interest here. GitHub takes part in the EU-US Data Privacy Framework ([its privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). The site sets no cookies and loads no trackers or outside fonts.
 
-## Changes and contact
+## Changes
 
 If this policy changes, we update this page and the date at the top.
-
-Ghazi Tounsi · [hello@napmoss.de](mailto:hello@napmoss.de) · [Imprint](/imprint)
