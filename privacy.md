@@ -16,18 +16,18 @@ This privacy policy covers **Motesong**, any other napmoss games and the website
 - **Ads** (Unity LevelPlay, Unity Ads, ironSource Ads) pay for the free game. These services get your IP address and the rough location it gives, your advertising ID and other device IDs, device details such as model, system and language, and which ads you saw or tapped. With **Personalized ads** they use this to pick ads for you. With **General ads** we tell them not to, but they still use some of it to show and count ads and stop fraud.
 - **Play statistics** (Unity Analytics) show us which levels are too hard or broken: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
 - **Crash reports** (Unity Diagnostics) help us fix the game: what went wrong, device details and a random ID. They are always on.
-- **Remote settings** (Unity Remote Config) let us tune the game without an update, for example how often ads show. At each start the game signs in to Unity with a random player ID and sends device details. They are always on.
+- **Remote settings** (Unity Remote Config) let us tune the game without an update, for example how often ads show. Once you have answered the privacy card, the game signs in to Unity with a random player ID at each start and sends device details.
 - **Purchases** go through Google Play or the App Store. We never see your payment details. The game and Unity's purchase service get the product and the receipt, and Unity also gets random IDs and device details.
 - **Google Play Games, or Game Center and iCloud,** handle achievements, leaderboards and cloud save if you are signed in. Leaderboards can show other players your platform name, picture and score. Cloud saves are kept in your own Google or Apple account.
-- **Emails:** we get your address and your message. The Support button adds the game version, your phone model and system, and your last round. You can delete these lines before you send.
+- **Emails:** we get your address and your message. The Support button adds the game version, your phone model and system, your last round and the random IDs our services use for you. You can delete these lines before you send.
 
 We never collect your precise location, contacts or photos. Data is encrypted on its way to these services.
 
 ## Our legal reasons
 
-- **Your consent:** personalized ads and play statistics, where the game asks you first.
+- **Your consent:** personalized ads and play statistics.
 - **Our contract with you:** purchases, achievements, leaderboards and cloud save.
-- **Our legitimate interests:** paying for a free game with ads, stopping ad fraud, fixing crashes, tuning the game and answering emails. Where the game doesn't ask first, this also covers personalized ads and play statistics.
+- **Our legitimate interests:** paying for a free game with ads, stopping ad fraud, fixing crashes, tuning the game and answering emails.
 
 You don't have to give us any data, but ads, purchases or cloud save can't work without it.
 
@@ -42,7 +42,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 ## Your choices
 
 - **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads and play statistics at any time.
-- **When we ask:** if your phone's region is in the EU or EEA, the UK or Switzerland, no ads load and no statistics are sent until you answer. If you say yes, the statistics include the levels you just played. In other regions both are on until you choose General ads.
+- **When we ask:** early in the game, everyone is asked. Until you answer, no ads load, no statistics are sent and no remote settings are fetched. If you choose Personalized ads, the statistics include the levels you just played.
 - **In your phone's settings:** delete your advertising ID (Android), or change tracking under Privacy & Security → Tracking (iOS).
 - **In a Unity ad:** the Data Privacy icon lets you opt out, or see or delete the data Unity holds for ads.
 - **Cloud save** can be switched off in the game's Settings. The copy already in your account stays there.
@@ -55,7 +55,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 - **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
 - **Emails:** until your question is settled, or longer if the law says so.
 
-To have data deleted, write to us. We don't know who you are and the game doesn't show its random IDs, so we may not find your data. If you bought something, an order number helps.
+To have data deleted, use the Support button in the game's Settings: its email includes the random IDs we need to find your data. Please leave them in. Without them we may not find it, since we don't know who you are.
 
 ## Your rights
 
