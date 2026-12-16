@@ -14,7 +14,7 @@ This privacy policy covers **Motesong**, any other napmoss games and the website
 
 - **Your progress** is saved on your device. Android may include it in your phone's normal backup.
 - **Ads** (Unity LevelPlay, Unity Ads, ironSource Ads) pay for the free game. These services get your IP address and the rough location it gives, your advertising ID and other device IDs, device details such as model, system and language, and which ads you saw or tapped. With **Personalized ads** they use this to pick ads for you. With **General ads** we tell them not to, but they still use some of it to show and count ads and stop fraud.
-- **Play statistics** (Unity Analytics), only if you turn them on, show us which levels are too hard or broken: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
+- **Play statistics** (Unity Analytics), only if you turn them on, help us improve the levels, ads and shop: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
 - **Crash reports** (Unity Diagnostics) help us fix the game: what went wrong, device details and a random ID. They are always on.
 - **Remote settings** (Unity Remote Config) let us tune the game without an update, for example how often ads show. Once you have answered the privacy card, the game signs in to Unity with a random player ID at each start and sends device details.
 - **Purchases** go through Google Play or the App Store. We never see your payment details. The game and Unity's purchase service get the product and the receipt, and Unity also gets random IDs and device details. Once you have answered the privacy card, the purchase service also sends Unity a short report at each start, even if you never buy. The game tells Unity not to use any of this for ads, nor for statistics unless you turn play statistics on.
@@ -41,7 +41,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 
 ## Your choices
 
-- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads, and switch off **Play statistics** to stop them at any time. Switching them off also deletes the play statistics already sent.
+- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads, and switch off **Play statistics** to stop them at any time. Switching them off also asks Unity to delete the play statistics already sent, as soon as the game is online (if you uninstall it before that, the request is not sent).
 - **When we ask:** early in the game, everyone is asked. Play statistics are off until you turn them on. Until you answer, no ads load, no statistics are sent and no remote settings are fetched. If you turn play statistics on, they include the levels you just played. On iOS, the tracking question only comes if you choose Personalized ads.
 - **In your phone's settings:** delete your advertising ID (Android), or change tracking under Privacy & Security → Tracking (iOS).
 - **In a Unity ad:** the Data Privacy icon lets you opt out, or see or delete the data Unity holds for ads.
@@ -55,7 +55,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 - **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
 - **Emails:** until your question is settled, or longer if the law says so.
 
-**To have your data deleted,** switch off Play statistics in Privacy options to delete those. For anything else, open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your player ID and pass requests about ad and purchase data on to Unity. Crash reports delete themselves after 90 days at most.
+**To have your data deleted,** switch off Play statistics in Privacy options while online, and the game asks Unity to delete them. For anything else, open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your player ID and pass requests about ad and purchase data on to Unity. Crash reports delete themselves after 90 days at most.
 
 ## Your rights
 
