@@ -41,7 +41,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 
 ## Your choices
 
-- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads, and switch off **Play statistics** to stop them at any time. Switching them off also asks Unity to delete the play statistics already sent.
+- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads, and switch off **Play statistics** to stop them at any time. Switching them off also asks Unity to delete the play statistics already sent, as soon as the game is online (if you uninstall it before that, the request is not sent).
 - **When we ask:** early in the game, everyone is asked. Play statistics are off until you turn them on. Until you answer, no ads load, no statistics are sent and no remote settings are fetched. If you turn play statistics on, they include the levels you just played. On iOS, the tracking question only comes if you choose Personalized ads.
 - **In your phone's settings:** delete your advertising ID (Android), or change tracking under Privacy & Security → Tracking (iOS).
 - **In a Unity ad:** the Data Privacy icon lets you opt out, or see or delete the data Unity holds for ads.
@@ -55,7 +55,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 - **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
 - **Emails:** until your question is settled, or longer if the law says so.
 
-**To have your data deleted,** switch off Play statistics in Privacy options, and the game asks Unity to delete them. For anything else, open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your player ID and pass requests about ad and purchase data on to Unity. Crash reports delete themselves after 90 days at most.
+**To have your data deleted,** switch off Play statistics in Privacy options while online, and the game asks Unity to delete them. For anything else, open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your player ID and pass requests about ad and purchase data on to Unity. Crash reports delete themselves after 90 days at most.
 
 ## Your rights
 
