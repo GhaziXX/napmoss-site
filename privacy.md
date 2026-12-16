@@ -4,20 +4,20 @@ title: Privacy policy
 
 # Privacy policy
 
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
 This privacy policy covers **Motesong**, any other napmoss games and the website napmoss.de. Ghazi Tounsi in Germany runs napmoss games and is responsible for your data ("we", "us"). Write to [hello@napmoss.de](mailto:hello@napmoss.de); our postal address is in the [imprint](/imprint).
 
-**In short:** you need no account with us, and the game never asks for your name or email. Partner services get data from your device to run ads, statistics, crash reports and purchases. You choose about personalized ads and play statistics, and can change your mind at any time.
+**In short:** you need no account with us, and the game never asks for your name or email. Partner services get data from your device to run ads, statistics, crash reports and purchases. You choose separately about personalized ads and play statistics, and can change your mind at any time.
 
 ## What we use, and why
 
 - **Your progress** is saved on your device. Android may include it in your phone's normal backup.
 - **Ads** (Unity LevelPlay, Unity Ads, ironSource Ads) pay for the free game. These services get your IP address and the rough location it gives, your advertising ID and other device IDs, device details such as model, system and language, and which ads you saw or tapped. With **Personalized ads** they use this to pick ads for you. With **General ads** we tell them not to, but they still use some of it to show and count ads and stop fraud.
-- **Play statistics** (Unity Analytics) show us which levels are too hard or broken: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
+- **Play statistics** (Unity Analytics), only if you turn them on, show us which levels are too hard or broken: levels, taps, results, ads, purchases, shares and changed settings, with your IP address, random IDs, a device ID and device details.
 - **Crash reports** (Unity Diagnostics) help us fix the game: what went wrong, device details and a random ID. They are always on.
 - **Remote settings** (Unity Remote Config) let us tune the game without an update, for example how often ads show. Once you have answered the privacy card, the game signs in to Unity with a random player ID at each start and sends device details.
-- **Purchases** go through Google Play or the App Store. We never see your payment details. The game and Unity's purchase service get the product and the receipt, and Unity also gets random IDs and device details.
+- **Purchases** go through Google Play or the App Store. We never see your payment details. The game and Unity's purchase service get the product and the receipt, and Unity also gets random IDs and device details. Once you have answered the privacy card, the purchase service also sends Unity a short report at each start, even if you never buy. The game tells Unity not to use any of this for ads, nor for statistics unless you turn play statistics on.
 - **Google Play Games, or Game Center and iCloud,** handle achievements, leaderboards and cloud save if you are signed in. Leaderboards can show other players your platform name, picture and score. Cloud saves are kept in your own Google or Apple account.
 - **Emails:** we get your address and your message. The Support button adds the game version, your phone model and system, your last round and the random IDs our services use for you. You can delete these lines before you send.
 
@@ -41,8 +41,8 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 
 ## Your choices
 
-- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads and play statistics at any time.
-- **When we ask:** early in the game, everyone is asked. Until you answer, no ads load, no statistics are sent and no remote settings are fetched. If you choose Personalized ads, the statistics include the levels you just played.
+- **Privacy options** in the game's Settings: choose **General ads** to turn off personalized ads, and switch off **Play statistics** to stop them at any time. Switching them off also deletes the play statistics already sent.
+- **When we ask:** early in the game, everyone is asked. Play statistics are off until you turn them on. Until you answer, no ads load, no statistics are sent and no remote settings are fetched. If you turn play statistics on, they include the levels you just played. On iOS, the tracking question only comes if you choose Personalized ads.
 - **In your phone's settings:** delete your advertising ID (Android), or change tracking under Privacy & Security → Tracking (iOS).
 - **In a Unity ad:** the Data Privacy icon lets you opt out, or see or delete the data Unity holds for ads.
 - **Cloud save** can be switched off in the game's Settings. The copy already in your account stays there.
@@ -55,7 +55,7 @@ Some data goes outside the EU, mainly to the United States and, for ironSource, 
 - **Google or Apple:** until you delete it in your Play Games profile, Google account or iCloud.
 - **Emails:** until your question is settled, or longer if the law says so.
 
-**To have your data deleted,** open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your play statistics and player ID, and pass requests about ad data on to Unity. Crash reports delete themselves after 90 days at most.
+**To have your data deleted,** switch off Play statistics in Privacy options to delete those. For anything else, open Settings in the game and tap Support, or write to [hello@napmoss.de](mailto:hello@napmoss.de). The Support email includes the random IDs we need to find your data, so please leave them in. Without them we may not find it, since we don't know who you are. We delete your player ID and pass requests about ad and purchase data on to Unity. Crash reports delete themselves after 90 days at most.
 
 ## Your rights
 
